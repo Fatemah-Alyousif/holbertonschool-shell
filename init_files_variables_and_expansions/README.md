@@ -8,3 +8,4 @@
 - `5-local_variables`: lists local variables, environment variables and functions.
 - `6-create_local_variable`: creates the local variable BEST with the value School.
 - `7-create_global_variable`: creates the global variable BEST with the value School.
+- `8-true_knowledge`: prints 128 plus the value of TRUEKNOWLEDGE.
